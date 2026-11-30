@@ -105,11 +105,11 @@ CATS.append(("Hair, Face &amp; Body", sub("Hair Restoration")+
   row("Sculptra BBL &mdash; 8 vials","$6,000")+row("EvolveX Body Contouring","$149","/tx")+row("EvolveX &mdash; Series of 6","$799")+row("Define &mdash; Cheeks (with Forma)","$175","/tx")+row("Define &mdash; Chin / Jawline (with Forma)","$175","/tx")+row("Define &mdash; Cheek + Chin (with Forma)","$300","/tx")+row("Define &mdash; Cheek + Chin, Series of 3","$700")+row("Define &mdash; Cheek + Chin, Series of 6","$1,200")+row("AccuTite","From $1,500")+row("QuantumRF","From $2,500")+row("FaceTite","From $3,500")+row("BodyTite","From $4,000","/area")))
 
 CATS.append(("Sexual Wellness", sub("Female Wellness")+
-  rowaka("V-Renew PRP","O-Shot&reg;","$800")+row("VTone (Muscle Strengthening)","$350","/tx")+row("VTone &mdash; Series of 6","$1,500")+
+  row("V-Renew PRP","$800")+row("VTone (Muscle Strengthening)","$350","/tx")+row("VTone &mdash; Series of 6","$1,500")+
   row("Morpheus8V (Remodeling)","$800")+row("Morpheus8V &mdash; Series of 3","$2,100")+
   row("FormaV (Tightening)","$500")+row("FormaV &mdash; Series of 3","$1,350")+
   row("EmpowerRF Complete &mdash; Morpheus8V &times;3, FormaV &times;3, VTone &times;6","$4,200")+
-  sub("Male Wellness")+rowaka("P-Renew PRP","P-Shot&reg;","$1,200")+row("Alma Duo","$500","/tx")+row("Grow Girth","$800","/syringe")))
+  sub("Male Wellness")+row("P-Renew PRP","$1,200")+row("Alma Duo","$500","/tx")+row("Grow Girth","$800","/syringe")))
 
 _HIDDEN_PEPTIDES = (("Peptide Therapy", sub("Priced monthly unless noted")+
   row("BPC-157","$150","/mo")+row("TB-500","$200","/mo")+row("Wolverine Stack (BPC-157 + TB-500)","$450","/mo")+

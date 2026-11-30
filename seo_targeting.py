@@ -57,7 +57,7 @@ PAGES = {'/': ('Med Spa in Huntington & Barboursville, WV | Serene', 'Physician-
  '/cheek-filler/': ('Cheek Filler in Huntington & Barboursville, WV', 'Physician-injected cheek filler near Huntington, WV to restore mid-face volume, lift and definition for a naturally refreshed look.'),
  '/aftercare/botox/': (None, 'Botox aftercare from Serene Med Spa Barboursville: what to do and avoid in the first 24 hours, when results appear and when to call us.'),
  '/aftercare/dermal-filler/': (None, 'Dermal filler aftercare from Serene Med Spa Barboursville: swelling and bruising tips, activities to avoid, and warning signs that need a call.'),
- '/aftercare/o-shot/': (None, 'O-Shot aftercare from Serene Med Spa Barboursville: comfort tips, activity guidance, what is normal after treatment and when to contact us.')}
+ '/aftercare/v-renew/': (None, 'O-Shot aftercare from Serene Med Spa Barboursville: comfort tips, activity guidance, what is normal after treatment and when to contact us.')}
 
 # ---- Define + OptimasMAX + Forma (Sep 28, 2026) ----
 PAGES.update({
