@@ -33,7 +33,7 @@ CATS.append(("Injectables", sub("Dermal Fillers &mdash; Juv&eacute;derm") +
   sub("Collagen &amp; Biostimulators")+
   row("Sculptra","$700","/vial")+row("Sculptra &mdash; 6 vials ($600/vial)","$3,600")+row("Sculptra &mdash; 8 vials ($575/vial)","$4,600")+row("Skinvive","$400","/syringe")+row("Under-Eye PRP","$400")+row("Under-Eye PRF","$600")+
   row("Kybella Fat Dissolver","$600","/vial")+row("Filler Reversal","$150+")+row("Kenalog Steroid Injection (scar / cyst)","$75")+
-  sub("PDO Threads &amp; Veins")+row("PDO Smooth Threads (collagen)","$275","/area")+row("PDO Lifting Threads &mdash; Small Area","$300")+row("PDO Lifting Threads &mdash; Large Area","$600")+row("Spider Vein Sclerotherapy","$300","/session")+
+  sub("PDO Threads")+row("PDO Threads Consultation","Complimentary")+row("Neck Lift with PDO Threads","$900")+row("PDO Thread Lift &mdash; 3-Vector Face Lift","$1,200")+row("Nasolabial Fold Thread Lift","$1,200")+row("Fox Eye (Foxtail) Lift","$800")+row("Under-Eye PDO Rejuvenation","$600")+row("Submental (Double Chin) Tightening","$450")+row("Vermillion Border Lip Definition","$300")+row("PDO Smooth Threads (collagen) &mdash; add-on","$250","/area")+sub("Veins")+row("Spider Vein Sclerotherapy","$300","/session")+
   '<div class="price-row" style="border:0"><span class="price-name" style="font-size:.8rem;color:var(--muted)"><strong>Tri-State price match.</strong> Bring us any published local price on the same injectable treatment and we&rsquo;ll match it.</span><span class="price-lead"></span><span class="price-val"></span></div>'))
 
 CATS.append(("Weight Loss &amp; Wellness",
