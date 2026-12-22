@@ -21,6 +21,7 @@ python3 build_obagi_shop.py   # Obagi store: /shop/, /shop/<product>/, /cart/, /
 echo "==> SEO trim";            python3 seo_trim.py
 echo "==> Sitemap";             python3 build_thankyou.py
 python3 patch_static_consult.py   # hand-built pages + popup.js -> Zoho form
+python3 popup_book_first.py       # popup: after the form, lead straight into booking (Dec 2026)
 python3 build_sitemap.py
 python3 complimentary_pass.py bundle/site   # "free consultation" -> "complimentary, no-commitment consultation"
 echo "==> Cache-bust";          python3 cachebust.py
